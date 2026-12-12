@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "reference_month": "2026-10",
-  "official_period_id": "202610",
+  "reference_month": "2026-11",
+  "official_period_id": "202611",
   "source_modified_at": "",
-  "detected_at": "2026-11-12T18:18:05+00:00",
-  "built_at": "2026-11-12T18:19:22+00:00",
-  "next_release_date": "2026-12-11",
+  "detected_at": "2026-12-12T03:21:00+00:00",
+  "built_at": "2026-12-12T03:21:56+00:00",
+  "next_release_date": "2027-01-12",
   "source_urls": {
     "periods": "https://servicodados.ibge.gov.br/api/v3/agregados/7060/periodos",
     "calendar": "https://servicodados.ibge.gov.br/api/v3/calendario/indice-nacional-de-precos-ao-consumidor-amplo",
